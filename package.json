@@ -1,0 +1,16 @@
+{
+  "name": "color-clamper",
+  "displayName": "Color Clamper",
+  "description": "Groups the colors in the active sprite and replaces each group with its average color.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Color Clamper"
+  },
+  "contributes": {
+    "scripts": [
+      {
+        "path": "main.lua"
+      }
+    ]
+  }
+}
